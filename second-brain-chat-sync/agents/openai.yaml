@@ -1,0 +1,7 @@
+interface:
+  display_name: "Second Brain Chat Sync"
+  short_description: "Stage chats, then import"
+  default_prompt: "Use $second-brain-chat-sync to download or pull my new Codex chat records into a neutral staging folder, then ask before importing them into my knowledge vault."
+
+policy:
+  allow_implicit_invocation: true
